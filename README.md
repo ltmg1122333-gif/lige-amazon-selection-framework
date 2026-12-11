@@ -1,5 +1,7 @@
 # 跨境长安李哥 · 亚马逊选品判断框架
 
+## Cross-Border Lige · Amazon Product Selection Framework
+
 选品判断思维框架讲义。
 
 打开 `index.html` 即可使用，无需安装。
